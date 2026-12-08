@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Metodika — Pedagoglar uchun metodik materiallar</title>
+  <meta name="description" content="Dars ishlanmalari, taqdimotlar, testlar, ish varaqlari va interfaol metodlar — pedagoglar uchun yagona metodik platforma." />
+  <meta name="author" content="Oybek Habibullayev" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo" aria-label="Metodika bosh sahifa">
+        <span class="logo__mark">M</span>
+        <span class="logo__text">Metodika<small>pedagoglar uchun</small></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#materials" class="nav__link">Materiallar</a>
+        <a href="#subjects" class="nav__link">Fanlar</a>
+        <a href="#methods" class="nav__link">Interfaol metodlar</a>
+        <a href="#builder" class="nav__link">Dars rejasi</a>
+        <a href="#" class="btn btn--primary nav__add" data-action="add">＋ Material qo'shish</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Mavzuni almashtirish" title="Mavzuni almashtirish">
+          <svg class="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M1.5 12h3M19.5 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+        </button>
+        <button class="icon-btn" id="savedOpen" aria-label="Saqlanganlar" title="Saqlanganlar">
+          <svg viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1z"/></svg>
+          <span class="badge" id="savedCount">0</span>
+        </button>
+        <button class="btn btn--primary header__add" data-action="add">＋ Material qo'shish</button>
+        <button class="burger" id="burger" aria-label="Menyu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="pill"><span class="pill__dot"></span> 2026–2027 o'quv yili uchun yangilangan</span>
+          <h1 class="hero__title">Har bir dars uchun <em>tayyor</em> metodik yechim</h1>
+          <p class="hero__text">Dars ishlanmalari, taqdimotlar, testlar, ish varaqlari va interfaol metodlar — barchasi bir joyda. Toping, moslashtiring va darsga bemalol kiring.</p>
+
+          <form class="search" id="heroSearch" autocomplete="off">
+            <svg viewBox="0 0 24 24" class="search__icon"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" id="heroQuery" placeholder="Mavzu, fan yoki sinf bo'yicha qidiring..." />
+            <button class="btn btn--primary" type="submit">Qidirish</button>
+            <ul class="suggest" id="suggest" role="listbox"></ul>
+          </form>
+
+          <div class="hero__quick" id="quickTags"></div>
+
+          <div class="stats">
+            <div class="stat"><b data-count="4820">0</b><span>metodik material</span></div>
+            <div class="stat"><b data-count="1350">0</b><span>faol pedagog</span></div>
+            <div class="stat"><b data-count="38">0</b><span>interfaol metod</span></div>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="board">
+            <div class="board__head"><span></span><span></span><span></span></div>
+            <div class="board__title">Dars rejasi · 7-sinf</div>
+            <div class="board__row"><i style="--w:92%"></i><b>Tashkiliy qism</b><small>2 daq</small></div>
+            <div class="board__row"><i style="--w:70%"></i><b>Aqliy hujum</b><small>8 daq</small></div>
+            <div class="board__row"><i style="--w:84%"></i><b>Yangi mavzu</b><small>15 daq</small></div>
+            <div class="board__row"><i style="--w:60%"></i><b>Klaster</b><small>10 daq</small></div>
+            <div class="board__row"><i style="--w:45%"></i><b>Baholash</b><small>5 daq</small></div>
+          </div>
+          <div class="float float--1"><span>📘</span><div><b>Dars ishlanmasi</b><small>DOCX · 12 bet</small></div></div>
+          <div class="float float--2"><span>✅</span><div><b>Test · 30 savol</b><small>Kalitlari bilan</small></div></div>
+          <div class="float float--3"><span>★ 4.9</span><div><small>1 240 yuklab olish</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="materials">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Katalog</span>
+          <h2 class="section__title">Metodik materiallar</h2>
+          <p class="section__text">Fan, sinf va material turi bo'yicha saralang — kerakli resursni soniyalarda toping.</p>
+        </div>
+
+        <div class="tabs reveal" id="typeTabs" role="tablist"></div>
+
+        <div class="toolbar reveal">
+          <div class="toolbar__search">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" id="fQuery" placeholder="Katalog ichida qidirish" />
+          </div>
+          <select id="fSubject" aria-label="Fan"></select>
+          <select id="fGrade" aria-label="Sinf"></select>
+          <select id="fFormat" aria-label="Format"></select>
+          <select id="sort" aria-label="Saralash">
+            <option value="new">Eng yangilari</option>
+            <option value="popular">Ko'p yuklab olingan</option>
+            <option value="rating">Yuqori reyting</option>
+            <option value="az">Nomi (A–Z)</option>
+          </select>
+        </div>
+
+        <div class="results-bar">
+          <p><b id="count">0</b> ta material topildi</p>
+          <div class="chips" id="chips"></div>
+        </div>
+
+        <div class="grid" id="grid"></div>
+
+        <div class="empty hidden" id="empty">
+          <div class="empty__art">📭</div>
+          <h3>Hech narsa topilmadi</h3>
+          <p>Filtrlarni yumshatib ko'ring yoki o'z materialingizni birinchi bo'lib qo'shing.</p>
+          <div class="empty__actions">
+            <button class="btn btn--ghost" id="emptyReset" type="button">Filtrlarni tozalash</button>
+            <button class="btn btn--primary" data-action="add" type="button">Material qo'shish</button>
+          </div>
+        </div>
+
+        <div class="more">
+          <button class="btn btn--ghost" id="loadMore" type="button">Yana ko'rsatish</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tinted" id="subjects">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Fanlar</span>
+          <h2 class="section__title">Fanlar bo'yicha bo'limlar</h2>
+          <p class="section__text">Fanni tanlang — katalog shu fan bo'yicha filtrlanadi.</p>
+        </div>
+        <div class="subjects" id="subjectGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="methods">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Pedagogik texnologiyalar</span>
+          <h2 class="section__title">Interfaol metodlar kutubxonasi</h2>
+          <p class="section__text">Har bir metod uchun bosqichma-bosqich yo'riqnoma, vaqt va guruh hajmi.</p>
+        </div>
+        <div class="methods" id="methodGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section--tinted" id="builder">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Vosita</span>
+          <h2 class="section__title">Dars rejasi konstruktori</h2>
+          <p class="section__text">Ma'lumotlarni kiriting — bosqichlar va vaqt taqsimoti bilan tayyor dars rejasi hosil bo'ladi.</p>
+        </div>
+
+        <div class="builder reveal">
+          <form class="builder__form card-surface" id="builderForm" novalidate>
+            <div class="row">
+              <label class="field">
+                <span>Fan</span>
+                <select name="subject" id="bSubject"></select>
+              </label>
+              <label class="field">
+                <span>Sinf</span>
+                <select name="grade" id="bGrade"></select>
+              </label>
+            </div>
+            <label class="field">
+              <span>Dars mavzusi *</span>
+              <input name="topic" placeholder="Masalan: Kasrlarni qo'shish va ayirish" required />
+              <small class="field__error"></small>
+            </label>
+            <div class="row">
+              <label class="field">
+                <span>Dars turi</span>
+                <select name="kind">
+                  <option>Yangi bilim beruvchi</option>
+                  <option>Mustahkamlash</option>
+                  <option>Aralash dars</option>
+                  <option>Nazorat darsi</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Davomiyligi</span>
+                <select name="duration">
+                  <option value="45">45 daqiqa</option>
+                  <option value="80">80 daqiqa (juftlik)</option>
+                </select>
+              </label>
+            </div>
+            <div class="field">
+              <span>Interfaol metodlar (2 tagacha)</span>
+              <div class="checks" id="bMethods"></div>
+            </div>
+            <label class="field">
+              <span>Jihozlar</span>
+              <input name="equipment" placeholder="Doska, proyektor, tarqatma materiallar" />
+            </label>
+            <button class="btn btn--primary btn--block" type="submit">Dars rejasini yaratish</button>
+          </form>
+
+          <div class="builder__output card-surface" id="planOutput">
+            <div class="plan-empty">
+              <div class="plan-empty__art">📝</div>
+              <h3>Dars rejangiz shu yerda paydo bo'ladi</h3>
+              <p>Chapdagi formani to'ldiring va «Dars rejasini yaratish» tugmasini bosing.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta reveal">
+          <div>
+            <h2>O'z tajribangizni hamkasblar bilan baham ko'ring</h2>
+            <p>Dars ishlanmangiz yoki testingiz boshqa pedagoglarga ham foyda bersin.</p>
+          </div>
+          <button class="btn btn--light btn--lg" data-action="add" type="button">Material qo'shish</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="logo"><span class="logo__mark">M</span><span class="logo__text">Metodika<small>pedagoglar uchun</small></span></a>
+        <p>Pedagoglar uchun metodik materiallar platformasi. Har bir dars — puxta tayyorlangan dars.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Bo'limlar</h4>
+        <a href="#materials">Materiallar</a>
+        <a href="#subjects">Fanlar</a>
+        <a href="#methods">Interfaol metodlar</a>
+        <a href="#builder">Dars rejasi</a>
+      </div>
+      <div class="footer__col">
+        <h4>Material turlari</h4>
+        <a href="#materials" data-type-link="ishlanma">Dars ishlanmalari</a>
+        <a href="#materials" data-type-link="taqdimot">Taqdimotlar</a>
+        <a href="#materials" data-type-link="test">Testlar</a>
+        <a href="#materials" data-type-link="qollanma">Metodik qo'llanmalar</a>
+      </div>
+      <div class="footer__col">
+        <h4>Aloqa</h4>
+        <span>Toshkent, O'zbekiston</span>
+        <span>info@metodika.uz</span>
+        <span>+998 71 000 00 00</span>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year"></span> Metodika. Barcha huquqlar himoyalangan.</span>
+      <span>Muallif: <b>Oybek Habibullayev</b></span>
+    </div>
+  </footer>
+
+  <div class="modal" id="materialModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true">
+      <button class="modal__close" data-close aria-label="Yopish">✕</button>
+      <div id="materialBody"></div>
+    </div>
+  </div>
+
+  <div class="modal" id="methodModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__dialog modal__dialog--sm" role="dialog" aria-modal="true">
+      <button class="modal__close" data-close aria-label="Yopish">✕</button>
+      <div id="methodBody"></div>
+    </div>
+  </div>
+
+  <div class="modal" id="addModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__dialog modal__dialog--sm" role="dialog" aria-modal="true" aria-labelledby="addTitle">
+      <button class="modal__close" data-close aria-label="Yopish">✕</button>
+      <div class="modal__pad">
+        <h2 class="modal__title" id="addTitle">Yangi material qo'shish</h2>
+        <form id="addForm" class="form" novalidate>
+          <label class="field">
+            <span>Material nomi *</span>
+            <input name="title" placeholder="Masalan: Fotosintez — dars ishlanmasi" />
+            <small class="field__error"></small>
+          </label>
+          <div class="row">
+            <label class="field">
+              <span>Fan *</span>
+              <select name="subject" id="aSubject"></select>
+            </label>
+            <label class="field">
+              <span>Sinf *</span>
+              <select name="grade" id="aGrade"></select>
+            </label>
+          </div>
+          <div class="row">
+            <label class="field">
+              <span>Material turi *</span>
+              <select name="type" id="aType"></select>
+            </label>
+            <label class="field">
+              <span>Format</span>
+              <select name="format" id="aFormat"></select>
+            </label>
+          </div>
+          <label class="field">
+            <span>Qisqacha tavsif *</span>
+            <textarea name="description" rows="4" placeholder="Material nimaga mo'ljallangan, qanday tuzilgan..."></textarea>
+            <small class="field__error"></small>
+          </label>
+          <label class="field">
+            <span>Muallif (F.I.Sh.) *</span>
+            <input name="author" placeholder="Familiya Ism" />
+            <small class="field__error"></small>
+          </label>
+          <button class="btn btn--primary btn--block btn--lg" type="submit">Materialni joylash</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <aside class="drawer" id="savedDrawer" aria-hidden="true">
+    <div class="drawer__backdrop" data-close></div>
+    <div class="drawer__panel">
+      <div class="drawer__head">
+        <h3>Saqlangan materiallar</h3>
+        <button class="modal__close" data-close aria-label="Yopish">✕</button>
+      </div>
+      <div class="drawer__list" id="savedList"></div>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <button class="to-top" id="toTop" aria-label="Yuqoriga">↑</button>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
